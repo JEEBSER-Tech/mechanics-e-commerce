@@ -1,3 +1,6 @@
+
+ @import "bootstrap/dist/css/bootstrap.min.css";
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -38,5 +41,34 @@ a {
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+}
+
+/* HIDE DESKTOP MENU ON MOBILE */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+  .mobile-menu-icon {
+    display: block !important;
+  }
+}
+
+/* HIDE MOBILE MENU ON DESKTOP */
+@media (min-width: 769px) {
+  .mobile-menu {
+    display: none;
+  }
+}
+
+/* Slide animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

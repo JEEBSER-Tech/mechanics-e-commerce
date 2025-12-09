@@ -1,66 +1,139 @@
 import Image from "next/image";
-import styles from "./page.module.css";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
+    <div className="bg-daek" style={{ minHeight: "100vh" }}>
+      <Navbar />
+
+      {/* HERO SECTION */}
+      <section className="position-relative mb-5">
         <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+          src="/hero.jpg"
+          width={800}
+          height={7000}
+          alt="Car Repair"
+          className="img-fluid w-100"
+          style={{ objectFit: "cover", maxHeight: "500px" }}
         />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+
+       
+      </section>
+
+      {/* FEATURES SECTION */}
+      <section className="container my-5">
+        <h2 className="text-center mb-4">Why Choose Our Platform?</h2>
+
+        <div className="row text-center">
+          <div className="col-md-4 mb-4">
+            <i className="bi bi-tools fs-1 text-primary"></i>
+            <h4 className="mt-3">Expert Mechanics</h4>
+            <p>Certified, experienced, and trusted mechanics at your service.</p>
+          </div>
+
+          <div className="col-md-4 mb-4">
+            <i className="bi bi-alarm fs-1 text-primary"></i>
+            <h4 className="mt-3">Fast Booking</h4>
+            <p>Book car repair services within minutes using our platform.</p>
+          </div>
+
+          <div className="col-md-4 mb-4">
+            <i className="bi bi-shield-check fs-1 text-primary"></i>
+            <h4 className="mt-3">Reliable & Secure</h4>
+            <p>Your data and repair services are handled safely and professionally.</p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+      </section>
+
+      {/* SERVICES SECTION */}
+      <section className="container my-5">
+        <h2 className="text-center mb-4">Our Services</h2>
+
+        <div className="row g-4">
+          <div className="col-md-4">
+            <div className="card shadow-sm">
+              <Image
+                src="/service1.jpg"
+                width={400}
+                height={280}
+                className="card-img-top"
+                alt="Engine Repair"
+              />
+              <div className="card-body">
+                <h5 className="card-title">Engine Repair</h5>
+                <p className="card-text">
+                  Complete diagnostic and engine fixing by certified mechanics.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-4">
+            <div className="card shadow-sm">
+              <Image
+                src="/service2.jpg"
+                width={400}
+                height={280}
+                className="card-img-top"
+                alt="Brake Service"
+              />
+              <div className="card-body">
+                <h5 className="card-title">Brake Service</h5>
+                <p className="card-text">
+                  Reliable brake inspection, replacement, and maintenance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-4">
+            <div className="card shadow-sm">
+              <Image
+                src="/service3.jpg"
+                width={400}
+                height={280}
+                className="card-img-top"
+                alt="Car Diagnosis"
+              />
+              <div className="card-body">
+                <h5 className="card-title">Car Diagnosis</h5>
+                <p className="card-text">
+                  Full car scanning to detect and fix issues before they grow.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CHOOSE US SECTION */}
+      <section className="container my-5">
+        <div className="row align-items-center">
+          <div className="col-md-6 mb-4">
             <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+              src="/mechanic.jpg"
+              width={600}
+              height={400}
+              className="img-fluid rounded-3 shadow-sm"
+              alt="Professional Mechanic"
             />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+          
+
+          <div className="col-md-6">
+            <h2 className="mb-3">Why Customers Trust Us</h2>
+            <ul className="list-group">
+              <li className="list-group-item">✔ Over 5 years experience</li>
+              <li className="list-group-item">✔ Professional and reliable services</li>
+              <li className="list-group-item">✔ Mobile mechanics available</li>
+              <li className="list-group-item">✔ We handle every car model</li>
+            </ul>
+          </div>
         </div>
-      </main>
+      </section>
+
+      <Footer />
     </div>
   );
 }

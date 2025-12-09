@@ -1,0 +1,4 @@
+export const metadata = {
+  title: "My Mechanic App",
+  description: "Mechanic booking and mobile repair platform",
+};
